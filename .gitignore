@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Data files
+*.csv
+binance_data_*/
+*_analysis_*.json
+*_report_*.txt
+*_report_*.json
+historical_data_*.json
+data_analysis_*.json
+cointegration_results_*.json
+pairs_analysis_results_*.json
+
+# Logs and outputs
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

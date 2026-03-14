@@ -1,0 +1,23 @@
+# Core cryptocurrency exchange library
+ccxt>=4.3.0
+
+# Web3 and DeFi integration
+web3>=6.11.0
+requests>=2.31.0
+
+# Data handling and analysis
+pandas>=2.1.0
+numpy>=1.24.0
+statsmodels>=0.14.0
+
+# Async support for better performance
+aiohttp>=3.8.0
+asyncio-throttle>=1.0.0
+
+# Optional: For more advanced DeFi data
+# uniswap-python>=0.7.0  # Uncomment if you want direct Uniswap integration
+
+# Utility libraries
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+streamlit>=1.36.0
